@@ -1,0 +1,14 @@
+[build-system]
+requires = ["maturin>=1.5,<2"]
+build-backend = "maturin"
+
+[project]
+name = "da_rs"
+version = "0.1.0"
+description = "学生提案型 DA の Rust 実装（sim/da.py から使う）"
+requires-python = ">=3.12"
+dependencies = ["numpy"]
+
+[tool.uv]
+# Rust のソースが変わったら作り直す
+cache-keys = [{ file = "pyproject.toml" }, { file = "Cargo.toml" }, { file = "src/**/*.rs" }]

@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.claude/
+da_rs/target/
+# 学生ごとの結果（スクリプトで再生成できる）。集計（*_summary.csv）と図だけを管理する
+results/**/*.csv
+!results/**/*_summary.csv

@@ -1,0 +1,23 @@
+[project]
+name = "bj22-lab-assignment"
+version = "1.0.0"
+license = "MIT"
+description = "研究室配属で +1 の席を第1希望数で決める規則と，学生提案型 DA の耐戦略性（シミュレーションのコード）"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "numba>=0.60",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+# DA の Rust 実装（--backend rust や check_da.py に使う。ビルドに Rust が必要）
+rust = ["da_rs"]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+da_rs = { path = "da_rs" }
